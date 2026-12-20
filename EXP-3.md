@@ -49,8 +49,14 @@ Key Features of DIT-FFT :
 7)Stop the program
 
 # MATLAB CODE:
+<img width="970" height="1600" alt="image" src="https://github.com/user-attachments/assets/b6d05896-fa6b-4073-9869-72dd6f449df0" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/8b505fe1-38c9-42c5-814f-d21d5121bce1" />
+
+
 
 # OUTPUT GRAPH :
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/788b6b2f-5ddd-4d5b-99ee-fecdb19ea7bc" />
+
 
 # RESULT:
 Thus, the Fast Fourier Transform of the given discrete-time signal was successfully computed using the Radix-2 Decimation-in-Time (DIT) FFT algorithm in MATLAB.
